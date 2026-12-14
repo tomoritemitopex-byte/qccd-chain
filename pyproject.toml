@@ -1,0 +1,5 @@
+[project]
+name = "proof-of-read"
+version = "0.1.0"
+description = "Measurement-certificate consensus: produced by physics, verified by hashing"
+requires-python = ">=3.10"
