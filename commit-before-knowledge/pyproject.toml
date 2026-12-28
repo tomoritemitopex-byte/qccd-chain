@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "commit-before-knowledge"
+version = "0.1.0"
+description = "Rung 6 of the QCCD-native chain: commitments stamped before the readouts they claim, so outcomes cannot be shopped."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["commit_before_knowledge*"]

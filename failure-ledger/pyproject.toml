@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "failure-ledger"
+version = "0.1.0"
+description = "Rung 12 of the QCCD-native chain: an honest device fault is a block; the chain survives what the device did not."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["failure_ledger*"]
